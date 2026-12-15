@@ -1,6 +1,6 @@
 ---
 name: dance
-description: Direct, build, and render original music-driven motion graphics from a BGM or song. Use for beat-synced animation, 3D phone reveals, particle choreography, and experimental graphic films with match cuts. Defaults to 3:4 portrait. Skip for choreography instruction or audio-only editing.
+description: Direct and render original motion graphics timed to background music (BGM). Use for beat-synced animation, 3D phone reveals, particle choreography, and experimental graphic films with match cuts. Defaults to 3:4 portrait. Skip for dance instruction or audio-only editing.
 ---
 
 # Dance
@@ -9,17 +9,22 @@ Make a finished motion graphics film that feels composed for this particular rec
 
 ## Start with the music
 
-1. Use the user's attached BGM or specified audio path immediately. If a referenced attachment is missing, ask them to resend it. If they already chose the default, skipped the upload, or asked you to proceed without supplying music, go straight to the fallback. Honor an explicit request for silence by skipping music intake and setting timing from the visual brief.
-2. Otherwise, make the first interaction a single invitation in the user's language. For example, “Upload your BGM, or choose ‘Use default’ for Fearless Funk (Slowed).” Offer upload and skip together. Give the user a chance to respond. Use the default after a skip, a reply without a track, or an unanswered optional upload prompt. In an unattended run, use the default immediately.
-3. Use the bundled [Fearless Funk (Slowed) excerpt](assets/fearless-funk-slowed.mp3) by DR MØB & Chris Linton. Resolve it relative to this `SKILL.md`, independent of the user's computer and current working directory. It runs for 41.70 seconds and already starts at the intended point in the song. Its first decoded sample is time zero.
+- **Music supplied.** Use the user's attachment or specified file directly. If a referenced attachment is missing, ask them to resend it. Preserve their selection. Skip the default music setup.
+- **No music supplied.** Begin with one invitation in the user's language. For example, “Upload your BGM, or choose ‘Use default’ for Fearless Funk (Slowed).” Offer upload and skip together. Give the user a chance to respond. If they skip or leave the optional upload unanswered, use the default without asking twice.
+- **Default already chosen or unattended run without music.** Go straight to the bundled track.
+- **Silence requested.** Bypass audio intake, analysis, and muxing. Time the film from the visual brief.
 
-For the default only, the Python 3 helper below prints the absolute audio path. It checks the bundled file first, then a project cache. If both are unavailable, it retrieves the exact excerpt from GitHub, checks its SHA-256 digest, and caches it under `.dance/` in the film project. The complete skill works offline. Run the shell examples from the skill directory with `PROJECT` set to the absolute film project directory.
+### Default music only
+
+Use the bundled [Fearless Funk (Slowed) excerpt](assets/fearless-funk-slowed.mp3) by DR MØB & Chris Linton. Resolve it relative to this `SKILL.md`, independent of the user's computer and current working directory. It runs for 41.70 seconds and already starts at the intended point in the song. Its first decoded sample is time zero.
+
+The Python 3 helper below prints the absolute audio path. It checks the bundled file first, then a project cache. If both are unavailable, it retrieves the exact excerpt from GitHub, checks its SHA-256 digest, and caches it under `.dance/` in the film project. A complete installation can use the track offline. Run the shell examples from the skill directory with `PROJECT` set to the absolute film project directory.
 
 ```sh
 BGM="$(python3 scripts/default_bgm.py "${PROJECT:?}")"
 ```
 
-If only these instructions are available, fetch the [same audio file from GitHub](https://raw.githubusercontent.com/vibe-motion/dance/3dd985bbd4295b258a067b39f4ca80ab6def46f7/assets/fearless-funk-slowed.mp3) into the project. Its SHA-256 is `0509fd78827724a0595fd99431038d023d9b72588f35fc571b78fce87e0e33b3`. If the chosen track cannot be obtained or decoded, identify the problem and ask for a working file. Preserve a supplied music choice.
+If only these instructions are available, fetch the [same audio file from GitHub](https://raw.githubusercontent.com/vibe-motion/dance/3dd985bbd4295b258a067b39f4ca80ab6def46f7/assets/fearless-funk-slowed.mp3) into the project. Its SHA-256 is `0509fd78827724a0595fd99431038d023d9b72588f35fc571b78fce87e0e33b3`. If the track cannot be obtained or decoded, identify the problem and ask for a working file.
 
 ## Find the edit in the recording
 
