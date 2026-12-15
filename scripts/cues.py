@@ -121,7 +121,7 @@ def main():
     parser.add_argument("input", metavar="INPUT")
     parser.add_argument("--start", type=float, default=0, metavar="SECONDS")
     parser.add_argument("--duration", type=float, metavar="SECONDS")
-    parser.add_argument("--fps", type=float, default=30)
+    parser.add_argument("--fps", type=float, default=60, help="Output frame rate (default 60)")
     parser.add_argument("-o", "--output", type=Path, metavar="FILE")
     args = parser.parse_args()
     if not math.isfinite(args.start) or args.start < 0:

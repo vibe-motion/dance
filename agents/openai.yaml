@@ -1,4 +1,4 @@
 interface:
   display_name: "Dance"
-  short_description: "Direct and render beat-synced 3D motion graphics"
-  default_prompt: "Use $dance to turn my music into a polished 3:4 motion graphics film."
+  short_description: "Make code dance through 2D graphics and 3D worlds"
+  default_prompt: "Use $dance to make a beat-synced 3:4 Vibe Motion film with expressive 2D animation, multiple 3D scenes, and a first-person flight."

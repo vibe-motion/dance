@@ -9,14 +9,14 @@ Pick techniques by what the audience should follow. A convincing chain might fol
 | Machined phone orbit | Rake a narrow softbox across the rail. Roll from a side sliver to the front glass, brake at three quarters, then allow the screen animation to catch up. | A moving highlight escapes the bevel as a line. |
 | Lens stack | Build concentric barrels, gaskets, recessed pupils, and tinted internal reflections. Rack focus through their depth. | The innermost ring becomes a tunnel mouth. |
 | Exploded assembly | Separate the glass, emissive panel, frame, and rear plate along local normals. Stagger their return with decreasing delay. | Continue through the last plane into its pixel lattice. |
-| Live interface | Render an original graphic to screen UVs under a glass layer. Give the small pill cutout and the main gesture related silhouettes. | Magnify the pill until it becomes a physical slot. |
+| Live interface | Render an original graphic to screen UVs under a glass layer. Use the verified display opening as a cue for the main gesture. | Magnify the pill until it becomes a physical slot. |
 | Glass slab | Refract a striped environment through a rounded solid. Let edge distortion reveal its thickness before rotating it. | Reassemble the displaced stripes as a folded fan. |
 | Chromatic prism | Split a white beam into a narrow spectral fan with slight channel-dependent refraction. Let the colors reunite on impact. | One band expands into a solid field. |
 | Caustic sweep | Move a focused light pattern over a matte surface as a transparent object passes above it. Keep its motion tied to the object. | A cusp sharpens into a drawn contour. |
 
 ### Phone construction notes
 
-In units of device width, start near 2.05–2.15 in height and 0.10–0.12 in thickness. Use separate radii for the plan-view corners and the small edge bevel. Inset the screen evenly along the rounded outline. Recess the display beneath the cover glass, keep camera rings proud of the back, and check the side buttons at grazing angles. Cull hidden faces. Check that the display disappears behind the chassis during a turn.
+Start with the [current model reference workflow](iphone.md). Derive the shell, raised camera assembly, lens centers, and button positions from the selected model. Use separate radii for the plan-view corners and the small edge bevel. Inset the screen evenly along the rounded outline. Recess the display beneath the cover glass, keep camera rings proud of the back, and check the side buttons at grazing angles. Cull hidden faces. Check that the display disappears behind the chassis during a turn.
 
 Light with a broad key, a grazing strip, and dark flags that carve readable bands in reflective metal. Move either the object or the reflection rig enough to reveal curvature. Stage a clean silhouette against a contrasting field before a macro crop. If a camera flies through a lens, project the actual lens center every frame and aim the camera there before accelerating.
 
